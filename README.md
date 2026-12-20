@@ -10,7 +10,7 @@ When used correctly, one-time pads are the only encryption system proven to achi
 
 ## Get It on the Microsoft Store
 
-* **Microsoft Store:** `https://apps.microsoft.com/detail/9PDP6SJG3LZS?hl=en-us&gl=GB&ocid=pdpshare`
+* **Microsoft Store:** [OTPXor-CLI](https://apps.microsoft.com/detail/9PDP6SJG3LZS?hl=en-us&gl=GB&ocid=pdpshare)
 * **Platform:** Windows 10 / 11 (x64) Command Line Interface
 * **Runtime:** Self-contained .NET 8 (no separate runtime installation required)
 
