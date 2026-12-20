@@ -1,6 +1,6 @@
 # Privacy Policy for OTPXor-CLI
 
-**Effective Date:** December 4, 2026  
+**Effective Date:** December 20, 2026  
 **Developer:** James Hilton 
 **Contact:** https://github.com/jrhilton/OTPXor
 
