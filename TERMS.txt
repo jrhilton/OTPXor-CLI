@@ -1,0 +1,253 @@
+====================================================================================
+OTPXor-CLI 1.2.0
+(C) 2026 James Hilton
+Note V.1.1+ supports Intel(R) RDRAND and files/pads >2GB in size
+====================================================================================  
+  
+ABOUT THIS PROGRAM
+
+OTPXor-CLI 1.2.0 is a local command-line utility for generating
+one-time pads and encoding or decoding files of any size, including
+files larger than 2 GB.
+
+When operated correctly, one-time pads can provide confidentiality
+without relying on passwords or cloud services.
+
+Please review the disclaimer, legal terms, conditions and security
+notices below before using this software. Running or using this
+software indicates your acceptance of these terms and conditions.
+
+FULL TERMS AND CONDITIONS
+
+A complete copy of these terms and conditions is included
+in the accompanying TERMS.txt file distributed with this
+software.
+
+The TERMS.txt file forms part of the terms and conditions
+governing the use of this software. In the event of any
+difference between this summary and the full terms, the
+full terms contained in TERMS.txt shall take precedence,
+subject to applicable law.
+
+DISCLAIMER
+
+This software is provided "AS IS", without warranty of any kind,
+express or implied, including but not limited to warranties of
+merchantability, fitness for a particular purpose, error-free
+operation and non-infringement.
+
+In no event shall the author or copyright holder be liable for any
+claim, damages or other liability, whether in an action of contract,
+tort or otherwise, arising from, out of or in connection with the
+software or its use, including data loss, corrupted files, or exposed
+or reused key material.
+
+Nothing in these terms excludes or limits any liability or rights
+that cannot lawfully be excluded or limited under applicable law.
+
+DATA PRIVACY
+
+This software does not collect, track or transmit usage data,
+telemetry or personal information.
+
+This application is designed to operate locally and does not
+intentionally collect, transmit or share user files, pad material
+or personal information.
+
+Network connectivity is not required for normal operation.
+
+CRYPTOGRAPHIC AND KEY SECURITY
+
+One-time pad confidentiality depends on uniformly random and
+unpredictable key material, sufficient key length, strict single use
+of every pad byte, and physical or operational secrecy.
+
+No software can protect compromised keys, endpoints or operator
+workflows.
+
+Under the strict mathematical conditions required for a true
+one-time pad, the encryption method provides information-theoretic
+confidentiality.
+
+However, this theoretical property does not guarantee that this
+software, its implementation, its random number generation or the
+systems on which it runs are secure or free from vulnerabilities.
+
+PAD MANAGEMENT AND RESPONSIBILITY
+
+The user is solely responsible for the generation, distribution,
+storage, tracking, allocation and destruction of all one-time pad
+material.
+
+The same pad material, including any previously consumed portion,
+must never be reused to encrypt another message or file.
+
+Failure to maintain accurate pad allocation and usage records may
+compromise confidentiality or make data permanently unrecoverable.
+
+Users are also responsible for securing their one-time pads, log
+files and transfer media.
+
+DATA INTEGRITY AND AUTHENTICATION
+
+The software does not necessarily provide cryptographic
+authentication, integrity verification or protection against
+deliberate modification of encrypted data.
+
+Unless explicitly documented as supported, users should not assume
+that encoded files have not been altered or that files originate
+from a trusted sender.
+
+Additional authentication mechanisms may be required where data
+integrity or sender verification is important.
+
+DATA LOSS AND IRRECOVERABILITY
+
+Lost, damaged or improperly tracked pads or .log files can make
+encoded data permanently unrecoverable.
+
+Interrupted operations may leave partial outputs or spent byte
+offsets.
+
+Users should maintain appropriate backups of original files and
+key material.
+
+APPLICATION LOGS
+
+Application logs and associated tracking files may contain
+information necessary for managing pad allocation and ensuring
+correct operation.
+
+Users are responsible for protecting these files against loss,
+unauthorised access, modification or corruption.
+
+Logs should not be assumed to provide cryptographic protection
+or tamper-proof records.
+
+SECURE DELETION
+
+Deleting files through the operating system does not guarantee
+the permanent or unrecoverable destruction of their contents.
+
+Users are responsible for selecting appropriate data sanitisation
+and destruction procedures for their storage devices and media.
+
+The software makes no guarantee that deleted pad material or
+temporary data has been securely erased.
+
+SOFTWARE RELIABILITY
+
+Although reasonable efforts may be made to ensure correct
+operation, the author does not warrant that the software will
+operate without bugs, defects, errors, interruptions or unexpected
+behaviour.
+
+Users should independently verify important operations and
+maintain appropriate backups of original files and key material.
+
+EXTERNAL AND HARDWARE DEPENDENCIES
+
+Behaviour and randomness quality can depend on the operating
+system, runtime, file system and native libraries outside this
+application's control.
+
+The software may use hardware-based random number generation
+instructions, including Intel RDRAND or AMD-supported equivalents,
+where available.
+
+The quality, availability and correct operation of these facilities
+depend on the underlying processor, firmware, operating system
+and hardware implementation.
+
+No guarantee is made regarding the quality or suitability of
+externally supplied or hardware-generated random data.
+
+Hardware support varies between processor models and platforms.
+
+SUPPORT AND DATA RECOVERY
+
+The software is provided without any guarantee of technical
+support, maintenance, updates or data recovery services.
+
+The author has no access to users' files, encryption pads or local
+application data and cannot recover lost or damaged key material
+or encrypted data.
+
+LEGAL COMPLIANCE AND EXPORT RESTRICTIONS
+
+Users are responsible for ensuring that their use, possession,
+distribution, transfer and export of this software and any
+associated cryptographic material complies with applicable laws
+and regulations in their jurisdiction.
+
+The author makes no representation that the software may lawfully
+be used, distributed or exported in every country.
+
+COMPLIANCE AND THREAT SUITABILITY
+
+This software does not guarantee compliance with any regulatory,
+legal or security standard.
+
+You must evaluate whether this tool fits your own threat model
+and operational requirements.
+
+COPYRIGHT AND INTELLECTUAL PROPERTY
+
+(C) 2026 James Hilton. All rights reserved.
+
+OTPXor-CLI, including its software, source code, design,
+documentation, graphics and associated materials, is owned by
+James Hilton or its respective rights holders and is protected
+by applicable intellectual property laws.
+
+No ownership of the software or its intellectual property is
+transferred to the user under this licence.
+
+SOFTWARE LICENCE
+
+Subject to these terms, the author grants you a limited,
+non-exclusive, non-transferable licence to install and use
+OTPXor-CLI for your own personal or internal business use.
+
+This licence permits use of the software only. It does not
+transfer ownership of, or any intellectual property rights in,
+the software to you.
+
+RESTRICTIONS
+
+You must not, except where expressly permitted by the author
+or applicable law:
+- Sell, resell, rent, lease, sublicense or commercially distribute
+  the software, or charge others for access to it.
+- Copy, reproduce, publish, share or distribute the software,
+  in whole or in part, or make it available to others.
+- Modify, adapt, translate or create derivative works based on
+  the software.
+- Reverse engineer, decompile, disassemble or otherwise attempt
+  to discover the source code, except where applicable law
+  expressly permits such activity.
+- Remove, alter or obscure copyright notices, branding or other
+  proprietary notices included with the software.
+- Use the software to violate any applicable law or regulation.
+
+You may make a backup copy where permitted by applicable law.
+
+Any permitted backup copy remains subject to these terms and
+must not be distributed or used to provide others with access
+to the software.
+
+TERMINATION
+
+This licence will terminate automatically if you materially
+breach its terms. On termination, you must stop using the
+software and delete all copies in your possession or control,
+except where retention is required or permitted by law.
+
+THIRD-PARTY COMPONENTS
+
+The software may include or rely on third-party components.
+Those components may be subject to separate licence terms,
+which will apply to the relevant components where applicable.
+
+All rights not expressly granted to you under this licence are
+reserved by the author or the relevant rights holder.
